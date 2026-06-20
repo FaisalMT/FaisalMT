@@ -1,16 +1,49 @@
-## Hi there 👋
+# 👨‍💻 Hi there, I’m a Computer Science Student
 
-<!--
-**FaisalMT/FaisalMT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student passionate about programming, problem-solving, and continuously improving my skills in software development.
 
-Here are some ideas to get you started:
+Currently focused on learning **C++** and building small projects to strengthen my fundamentals.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+
+- C++
+- Basic Data Structures
+- Problem Solving (Beginner)
+- Git & GitHub (Basic)
+
+---
+
+## 📌 Projects
+
+### 📊 Word Analyzer
+A simple C++ console application that analyzes input text and performs basic word processing.
+
+**Features:**
+- Counts total words  
+- Finds word frequency (if implemented)  
+- Basic text statistics  
+
+💡 Built as part of my learning journey in C++ and programming fundamentals.
+
+---
+
+## 🎯 Goals
+
+- Strengthen my C++ programming skills  
+- Learn Data Structures & Algorithms deeply  
+- Build more practical and real-world projects  
+- Improve problem-solving abilities  
+
+---
+
+## 📫 Contact
+
+- Email: 472108695@mu.edu.sa
+
+---
+
+## ⭐ Notes
+
+This profile is part of my journey as a Computer Science student, and I’m continuously learning and improving step by step.
