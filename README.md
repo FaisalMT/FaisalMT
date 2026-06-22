@@ -73,4 +73,4 @@ A simple console game where the player guesses a randomly generated number.
 
 ## ⭐ Notes
 
-This profile is part of my journey as a Computer Science student, and I’m continuously learning and improving step by step.
+This profile is part of my journey as a Information Technology student, and I’m continuously learning and improving step by step.
