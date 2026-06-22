@@ -1,6 +1,6 @@
 # 👨‍💻 Hi there, I’m a Computer Science Student
 
-🎓 Computer Science student passionate about programming, problem-solving, and continuously improving my skills in software development.
+🎓 Information Technology student passionate about programming, problem-solving, and continuously improving my skills in software development.
 
 Currently focused on learning **C++** and building small projects to strengthen my fundamentals.
 
