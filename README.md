@@ -1,4 +1,4 @@
-# 👨‍💻 Hi there, I’m a Computer Science Student
+# 👨‍💻 Hi there, I’m an Information Technology Student
 
 🎓 Information Technology student passionate about programming, problem-solving, and continuously improving my skills in software development.
 
