@@ -19,14 +19,40 @@ Currently focused on learning **C++** and building small projects to strengthen 
 ## 📌 Projects
 
 ### 📊 Word Analyzer
-A simple C++ console application that analyzes input text and performs basic word processing.
+A simple C++ console application that analyzes input text and performs basic string processing.
 
 **Features:**
-- Counts total words  
-- Finds word frequency (if implemented)  
-- Basic text statistics  
+- Word length analysis  
+- First and last character detection  
+- Character search in a word  
 
-💡 Built as part of my learning journey in C++ and programming fundamentals.
+💡 Built using strings, loops, and functions.
+
+---
+
+### 🧮 Calculator Project
+A simple console-based calculator that performs basic arithmetic operations.
+
+**Features:**
+- Addition, Subtraction, Multiplication, Division  
+- Uses functions for each operation  
+- Switch statement for menu selection  
+- Division by zero handling  
+
+💡 Built to practice functions and program structure in C++.
+
+---
+
+### 🎮 Number Guessing Game
+A simple console game where the player guesses a randomly generated number.
+
+**Features:**
+- Random number generation (1–100)  
+- Hint system (Too High / Too Low)  
+- Attempt counter  
+- Uses loops and functions  
+
+💡 Built to practice loops, functions, and randomness in C++.
 
 ---
 
